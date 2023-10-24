@@ -3,9 +3,9 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "concurrently \"yarn run codegen\" next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && concurrently \"yarn run codegen\" next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "codegen": "graphql-codegen --config codegen.ts --watch"
   },
